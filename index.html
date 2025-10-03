@@ -13,68 +13,52 @@
 </head>
 
 <body>
-    <nav class="menu">
-        <input type="checkbox" id="menu-checkbox" class="menu-checkbox" />
-        <label for="menu-checkbox" class="menu-toggle" aria-label="Abrir menu">&#9776</label>
-        <ul class="menu-list">
-            <li><a href="#home">Home</a></li>
-            <li><a href="#sobre-nos">Sobre Nós</a></li>
-            <li><a href="#servicos">Serviços</a></li>
-            <li><a href="#depoimentos">Depoimentos</a></li>
-            <li><a href="#contato">Contato</a></li>
+    <nav>
+        <ul class="nav__lista">
+            <li><a href="home.html" class="nav__link">Home</a></li>
+            <li><a href="sobre-nos.html" class="nav__link">Sobre Nós</a></li>
+            <li><a href="servicos.html" class="nav__link">Serviços</a></li>
+            <li><a href="depoimentos.html" class="nav__link">Depoimentos</a></li>
+            <li><a href="contato.html" class="nav__link">Contato</a></li>
         </ul>
     </nav>
 
     <div class="container">
-        <section class="home">
-            <p> Um banner de boas-vindas destacando a agência e seu diferencial.</p>
-            <img
-                src="img/imagem-pequena.png"
-                srcset="img/imagem-pequena.png 600w"
-                alt="Banner da Agência Criativa Web" >
+        <section class="container__home">
+            <p> Seja bem-vindo a agencia que mais constroi carreiras no Brasil.</p>
+            <img src="img/banner-agencia.png" srcset="img/banner-agencia.png 600w" alt="imagem aleatoria 1">
         </section>
 
-        <section class="sobre-nos">
-            <p>Breve descrição da agência e seus valores.</p>
-            <img
-            src="img/gojo.png"
-            srcset="img/gojo.png 600w"
-            alt="gojo do anime jujutsu">
+        <section class="container__sobre-nos">
+            <p>Aqui nossos valores constroem carater em nossos modelos.</p>
+            <img src="img/agencia-descricao.png" srcset="img/agencia-descricao.png 600w" alt="imagem aleatoria 2">
         </section>
 
-        <section class="servicos">
-            <p>Lista de serviços oferecidos (ex: design gráfico, desenvolvimento web, branding, etc.).</p>
-            <img
-            src="img/oi.png"
-            srcset="img/oi.png 600w"
-            alt="algum anime ai">
+        <section class="container__servicos">
+            <p>Uma breve lista de nossos serviços prestados</p>
+            <img src="img/lista-servicos.jpg" srcset="img/lista-servicos.jpg 600w" alt="imagem aleatoria 3">
         </section>
 
-        <section class="depoimentos">
-            <p>Comentários de clientes fictícios para reforçar a credibilidade da agência.</p>
-            <img
-            src="img/sei-la.png"
-            srcset="img/sei-la.png 600w"
-            alt="imagem aleatoria">
+        <section class="container__depoimentos">
+            <p>Não somos nós que dissemos que somos os melhores, são os nossos clientes</p>
+            <img src="img/comentarios.png" srcset="img/comentarios.png 600w" alt="imagem aleatoria 4">
         </section>
 
-        <section class="contato">
-            <p>Informações para contato (endereço, telefone, e-mail e um formulário de contato).</p>
-            <img
-            src="img/uau.png"
-            srcset="img/uau.png 600w"
-            alt="imagem aleatoria">
+        <section class="container__contato">
+            <p>Vamos construir uma carreira de sucesso? Nos contate!</p>
+            <img src="img/contact-us.png" srcset="img/contact-us.png 600w" alt="imagem aleatoria 5">
+
             <form class="formulario" action="" method="post">
-                <label for="nome">Nome:</label>
+                <label for="nome" class="formulario__rotulos">Nome:</label>
                 <input type="text" id="nome" name="nome" required><br>
 
-                <label for="email">Email:</label>
+                <label for="email" class="formulario__rotulos">Email:</label>
                 <input type="email" id="email" name="email" required><br>
 
-                <label for="mensagem">Mensagem:</label>
+                <label for="mensagem" class="formulario__rotulos">Mensagem:</label>
                 <textarea id="mensagem" name="mensagem" rows="4" required></textarea>
 
-                <button type="submit">Enviar</button>
+                <button type="submit" class="button">Enviar</button>
             </form>
 
         </section>
