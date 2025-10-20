@@ -1,0 +1,11 @@
+{
+    "version": 3,
+    "sourceRoot": "",
+    "sources": [
+        "../scss/_variaveis.scss",
+        "../scss/_base.scss"
+    ],
+    "names": [],
+    "mappings": "AAAQ;ACER;EACI;EACA;;;AAGJ;EACI,kBDJW;;;ACOf;EACI,aDVc;ECWd,aDVS;ECWT,WDPY;;;ACUhB;EACI,ODbQ;;;ACgBZ;EACI,aDpBc;ECqBd,ODjBQ;ECkBR,aDrBS;;;ACwBb;EACI,ODtBQ;ECuBR,aD3Bc;EC4Bd,aD3BS;;;AC8Bb;EACI,OD9BW;EC+BX,WD5BY;EC6BZ,aDlCc;ECmCd,aDlCS",
+    "file": "estilos.css"
+}

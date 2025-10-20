@@ -1,0 +1,24 @@
+@use "sass:math";
+
+.container {
+    @include display-grid;
+    grid-template-columns: repeat(auto-fit, minmax(math.div(100%, 3), 1fr));
+    gap: 2em;
+}
+
+section {
+    @include display-flex;
+    flex-direction: column;
+    gap: 1em;
+}
+
+.formulario {
+    @include display-grid;
+    gap: 0.5em;
+}
+
+.formulario__rotulos {
+    color: $cor-fundo;
+    font-family: $fonte-principal;
+    font-weight: $peso-fonte;
+}

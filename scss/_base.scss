@@ -1,0 +1,40 @@
+@use '_variaveis.scss';
+
+* {
+    margin: 0;
+    padding: 0;
+}
+
+body {
+    background-color: $cor-primaria;
+}
+
+ul {
+    font-family: $fonte-principal;
+    font-weight: $peso-fonte;
+    font-size: $tamanho-fonte;
+}
+
+.nav__link {
+    color: $cor-texto;
+}
+
+p {
+    font-family: $fonte-principal;
+    color: $cor-fundo;
+    font-weight: $peso-fonte;
+}
+
+.formulario__rotulos {
+    color: $cor-fundo;
+    font-family: $fonte-principal;
+    font-weight: $peso-fonte;
+}
+
+.button {
+    color: $cor-primaria;
+    font-size: $tamanho-fonte;
+    font-family: $fonte-principal;
+    font-weight: $peso-fonte;
+
+}

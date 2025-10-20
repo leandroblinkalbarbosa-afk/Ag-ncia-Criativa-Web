@@ -1,0 +1,19 @@
+@mixin display-flex {
+    display: flex;
+}
+
+@mixin display-grid {
+    display: grid;
+}
+
+@mixin display-inline-block {
+    display: inline-block;
+}
+
+@mixin decoracao-texto {
+    text-decoration: none;
+}
+
+@mixin text-align {
+    text-align: center;
+}

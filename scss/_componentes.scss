@@ -1,0 +1,45 @@
+ul {
+    list-style: none;
+    font-family: $fonte-principal;
+    font-weight: $peso-fonte;
+}
+
+.nav__lista {
+    @include display-flex;
+    flex-direction: row;
+    gap: 1.5em;
+    justify-content: center;
+}
+
+.nav__link {
+    @include decoracao-texto;
+    color: $cor-texto;
+}
+
+.button {
+    background-color: $cor-fundo;
+    border: none;
+    color: $cor-primaria;
+    padding: 15px 32px;
+    @include text-align;
+    @include decoracao-texto;
+    @include display-inline-block;
+    font-size: $tamanho-fonte;
+    cursor: pointer;
+    font-family: $fonte-principal;
+    font-weight: $peso-fonte;
+}
+
+.button:hover {
+    background-color: $cor-primaria;
+    border: $raio-borda $cor-fundo;
+    color: $cor-fundo;
+    padding: 15px 32px;
+    @include text-align;
+    @include decoracao-texto;
+    @include display-inline-block;
+    font-size: $tamanho-fonte;
+    cursor: pointer;
+    font-family: $fonte-principal;
+    font-weight: $peso-fonte;
+}
